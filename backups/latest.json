@@ -253,7 +253,7 @@
       "2": "mrciacy2cjps3"
     },
     "2026-11-06": {
-      "2": "mrcddrfdia96e"
+      "2": "mvl6rdt5nwmhy"
     },
     "2026-11-09": {
       "2": "mrciacy2cjps3"
@@ -919,12 +919,31 @@
       ],
       [
         "mtk6ntxgj3f0a",
-        "mrciacy2cjps3"
+        "mrciacy2cjps3",
+        "mrcddrfdia96e",
+        "mrcbnsy7oqucc",
+        "mrdhpzvt3a0ox"
       ]
     ],
     "2026-11-13": {
       "2": [
-        "mrcbnsy7oqucc"
+        "mrcbnsy7oqucc",
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-11-20": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-11-23": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-11-24": {
+      "2": [
+        "mrdhpzvt3a0ox"
       ]
     },
     "2026-11-25": [
@@ -933,9 +952,55 @@
         "mtk6ntxgj3f0a"
       ],
       [
-        "mtk6ntxgj3f0a"
+        "mtk6ntxgj3f0a",
+        "mrdhpzvt3a0ox"
       ]
-    ]
+    ],
+    "2026-12-04": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-11": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-18": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-21": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-22": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-23": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-28": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-29": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    },
+    "2026-12-30": {
+      "2": [
+        "mrdhpzvt3a0ox"
+      ]
+    }
   },
   "pin": {
     "2026-07-09": {
@@ -993,7 +1058,8 @@
       "mrdhpzvt3a0ox": 2,
       "mre05afx4za5l": 2,
       "mrp423kfqtpq3": 3,
-      "mtk6ntxgj3f0a": 1
+      "mtk6ntxgj3f0a": 1,
+      "mvl6rdt5nwmhy": 1
     }
   },
   "sat": {
